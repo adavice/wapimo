@@ -5502,3 +5502,19 @@ h2.terms_title {
 	width: 100%;
 	box-shadow: none;
 }
+
+/*new*/
+.login_page.cancel .form-control {
+	margin-top: 0;
+	width: 100%;
+}
+
+.login_page.cancel .iti{
+	width: 100%;
+}
+
+@media screen and (max-width: 991px) {
+    .login_page.cancel .form-control {
+        width: 100%;
+    }
+}
